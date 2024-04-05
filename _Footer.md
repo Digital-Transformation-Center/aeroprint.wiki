@@ -1,1 +1,1 @@
-&copy;
+<p style="width:100%; text-align: center;">&copy; University of Dayton Research Institute 2024</p>
