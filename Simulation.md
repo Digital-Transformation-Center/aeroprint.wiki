@@ -52,6 +52,14 @@ Then, start the PX4 HITL driver on Starling.
     $ adb shell
     voxl2:/$ voxl-px4-hitl
 ```
-
+Configure the microDDS service for PX4 and the VOXL mpa to ros2 script.
+```
+    voxl2:/$ voxl-configure-microdds # Select enable
+    voxl2:/$ voxl-configure-mpa-to-ros2
+```
 Now, in a new terminal, either ```adb shell``` or ```ssh``` into the starling, and run the ROS script as you would normally.
+```
+    voxl2:/$ ros2 run voxl_offboard_figure8 voxl_offboard_figure8
+```
+
 
