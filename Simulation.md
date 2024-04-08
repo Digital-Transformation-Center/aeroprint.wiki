@@ -61,5 +61,3 @@ Now, in a new terminal, either ```adb shell``` or ```ssh``` into the starling, a
 ```
     voxl2:/$ ros2 run voxl_offboard_figure8 voxl_offboard_figure8
 ```
-
-
