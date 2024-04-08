@@ -18,11 +18,17 @@ First, plug the USB to TTL JST connector into the ESC connector on the VOXL2. In
 > Do not connect the VCC (RED) connectors.
 
 ### Simulation Installation
-To download the simulation environment in Ubuntu, run the following commands.
-``` bash
-    $ wget https://storage.googleapis.com/modalai_public/modal_dockers/voxl-gazebo-docker_v1_2.tgz -P ~/
-    $ docker load < ~/voxl-gazebo-docker_v1_2.tgz
-    $ docker tag voxl-gazebo-docker:v1.2 voxl-gazebo-docker:latest
+>[!TIP]
+>Use Ubuntu to run the simulation either natively, or in a VM.
+> WSL may not work due to networking issues.
+```bash
+wget https://storage.googleapis.com/modalai_public/modal_dockers/voxl-gazebo-docker_v1_2.tgz -P ~/
+```
+```bash
+docker load < ~/voxl-gazebo-docker_v1_2.tgz
+```
+```bash
+docker tag voxl-gazebo-docker:v1.2 voxl-gazebo-docker:latest
 ```
 
 ### Running the Simulation
