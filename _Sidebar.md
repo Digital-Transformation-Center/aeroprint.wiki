@@ -1,2 +1,2 @@
-- [[Home|home]]
+- [[Getting Started|home#getting-started]]
 - [[Installation|installation]]
