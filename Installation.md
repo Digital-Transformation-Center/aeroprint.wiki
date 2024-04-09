@@ -1,17 +1,24 @@
-# Dependencies
-This project uses a variety of external dependencies. It is important to understand what all these repositories do and how and where to install them. Some files are built to simplify the installation of dependencies, so it is also imperative to understand which files control dependencies.
+The AeroPrint project requires the installation of a large number of packages. Many of these are operating-system-specific. Because of this, it is best to develop within an Ubuntu 20.04 container or virtual machine. For more information on this, see [Setting Up Ubuntu](#setting-up-ubuntu).
 
-## General Install File
-In the main directory, the ```aeroprint_setup.bash``` script automates the process of installing some general dependencies for this project. Dependencies installed by this file include: 
-- git
-  - git will be installed in case it is not already.
-- Aeroprint Repository
-  - If the script does not find the ```aeroprint``` directory in your ```home``` directory, it will clone the repository using git.
-- ROS 2 Foxy
-  - If the script does not find ROS 2 foxy properly installed on the system, it will install it using the installation instructions in the [ROS 2 Foxy docs](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html).
-- Pip
-  - Pip will be an essential package for managing python packages.
+## Installing AeroPrint Tools
+A script has been created to install all the necessary tools to get started on AeroPrint development. In aUbuntu 20.04 terminal, paste and execute the following script:
+```bash
+sudo apt install curl &&\
+sudo curl -sSL https://github.com/kuederleR/aeroprint/raw/master/aeroprint_setup.bash | sh
+```
 
-## Package Dependencies
-This project is broken down into packages. Each folder within the ```aeroprint/src/``` directory is a package. The ```package.xml``` file located in these packages will be used to identify dependencies within the package. When running ```colcon build```, common packages will be installed and sourced for use. See [Managing Dependencies With rosdep](https://docs.ros.org/en/foxy/Tutorials/Intermediate/Rosdep.html) for more information on how to add dependencies to packages. 
+## Prerequisites
+- None!
 
+This will:
+- Install or update Git
+- Clone the AeroPrint repository
+- Install ROS 2 Foxy
+- Install RosDep
+- Source ROS Foxy in bash
+- Source the AeroPrint environment in bash
+- Install pip
+
+Where this script is meant to install packages, it will skip install if the package is already installed (such as ROS, pip, etc.).
+
+## Setting Up Ubuntu
