@@ -3,11 +3,21 @@ When you have [created scripts](https://github.com/kuederleR/aeroprint/wiki/Cont
 2) Run a single script with `ros2 run`
 
 ## Prerequisites
-ROS2 Foxy must be installed.
+- ROS2 Foxy must be installed.
+- ROSDep must be installed.
+
+## Install Dependencies
+>[!NOTE]
+> You will have to do this step every time the dependencies in `package.xml` files are changed.
+
+ROS provides an easy way to ensure the correct dependencies are kept consistent when a ROS package is used across multiple computers. To install the necessary dependencies, run the comand:
+```bash
+rosdep install --from-paths src --ignore-src -r
+```
 
 ## Build The Package
 
->[!Tip]
+>[!NOTE]
 > You will have to do this step every time you modify dependencies or change source code. If you do not, the changes you have made will not take effect.
 
 In a bash terminal, in the `aeroprint/` directory, run `colcon build`. The output should look like the following: 
