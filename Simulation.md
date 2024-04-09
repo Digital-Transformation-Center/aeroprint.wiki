@@ -4,6 +4,7 @@ ModalAI provides a containerized simulation environment that allow for Hardware 
 ## Prerequisites
 > - Docker is installed and running
 > - Android Debug Bridge (ADB) is installed
+- [AeroPrint Installation](https://github.com/kuederleR/aeroprint/wiki/Contributing)
 
 ## Simulating ROS Flight
 1) [Make hardware connections](#hardware)
