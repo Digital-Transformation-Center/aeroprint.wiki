@@ -1,4 +1,3 @@
-# Contributing
 If you wish to contribute to this repository, there are several guidelines that you must follow. This article will lay out all of the important details for editing code or contributing new code to the repository. 
 
 ## Connecting to The Repository
