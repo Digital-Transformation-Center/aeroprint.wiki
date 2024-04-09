@@ -1,5 +1,8 @@
 If you wish to contribute to this repository, there are several guidelines that you must follow. This article will lay out all of the important details for editing code or contributing new code to the repository. 
 
+## Prerequisites
+- [AeroPrint Installation](https://github.com/kuederleR/aeroprint/wiki/Installation)
+
 ## Connecting to The Repository
 The easiest way to connect to this repository is to connect to git via ssh. If you do not know how to do so, follow [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
