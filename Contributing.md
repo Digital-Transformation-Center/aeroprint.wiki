@@ -76,4 +76,53 @@ Below is an example with three executables. The first one can be run with `ros2 
 
 ![image](https://github.com/kuederleR/aeroprint/assets/85215865/ecfd0bd3-5d8c-47e2-98e4-258ed298cca3)
 
+### Adding Dependencies to Packages
+Most of the scripts we write will have dependencies, whether its `rclpy` for ROS 2, `opencv` for image processing, or anything else. Because of this, is it essential that we have a way to ensure wherever we want to build our package, all of the necessary dependencies are installed. To do this, ROS has a package manager called rosdep, which can search the `package.xml` files for dependencies. 
+
+The `package.xml` file should contain an exhaustive list of dependencies that are not preinstalled in Ubuntu. For example, if you python file has `import cv2`, you will have to add the dependency for the package that contains `cv2`. In this case, the package is the python package called `opencv`. You will have to figure out the proper key to use for your package. For most python packages, we will use `python3-package_name>`, where `<package_name>` is the name of the package. For opencv, it is `python3-opencv`. 
+
+There are 3 steps to adding your dependency to the package.
+1) Find the key for your package
+2) Decide which dependency tag is appropriate
+3) Add the dependency to the package.xml file
+
+#### Finding The Key For a Dependency
+ROS provides two files listing keys for dependencies
+- [Python Keys](https://raw.githubusercontent.com/ros/rosdistro/master/rosdep/python.yaml)
+  - Keys for python dependencies
+- [Base Keys](https://raw.githubusercontent.com/ros/rosdistro/master/rosdep/base.yaml) 
+  - Keys for all other dependencies
+
+Search (Ctrl + F) the appropriate file for the name of your dependency. For `opencv`, I will search the python keys for 'opencv', and search for a section that specifies python3. Below is what I find: 
+```yaml
+python3-opencv:
+  debian: [python3-opencv]
+  fedora: [python3-opencv]
+  gentoo: ['media-libs/opencv[python]']
+  nixos: [python3Packages.opencv4]
+  openembedded: [opencv@meta-oe]
+  opensuse: [python3-opencv]
+  rhel:
+    '*': [python3-opencv]
+    '7': null
+    '8': null
+  ubuntu: [python3-opencv]
+```
+
+These files list keys, specific to certain operating systems. Always select the key specific to Ubuntu. Here, we see this key is `python3-opencv`.
+
+#### Deciding an Appropriate Dependency Tag
+ROSDep provides several options top specify where the dependency is needed:
+- For dependencies only used in testing the code (e.g. gtest), use `test_depend`.
+- For dependencies only used in building the code, use `build_depend`.
+- For dependencies needed by headers the code exports, use `build_export_depend`.
+- For dependencies only used when running the code, use `exec_depend`.
+- For mixed purposes, use `depend`, which covers build, export, and execution time dependencies.
+
+Most python packages will be needed at execution, so we will primarily be using `exec_depend`.
+
+#### Adding The Dependency to Package.xml
+Open the `package.xml` file in the package that you are working on. Add to the list of dependencies, using the key and tag you previously chose. An example is shown below, where the opencv dependency is added on line 17, based on the previous steps.
+
+![image](https://github.com/kuederleR/aeroprint/assets/85215865/370fe956-cd53-433b-893a-5387b75407c6)
 
