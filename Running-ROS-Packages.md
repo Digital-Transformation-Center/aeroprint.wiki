@@ -1,0 +1,1 @@
+When you have [created scripts](https://github.com/kuederleR/aeroprint/wiki/Contributing#creating-ros-scripts) to run, you will, of course, want to run them.
