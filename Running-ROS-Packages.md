@@ -3,9 +3,7 @@ When you have [created scripts](https://github.com/kuederleR/aeroprint/wiki/Cont
 2) Run a single script with `ros2 run`
 
 ## Prerequisites
-- ROS2 Foxy must be installed.
-- ROSDep must be installed.
-
+- [Contributing to AeroPrint](https://github.com/kuederleR/aeroprint/wiki/Contributing)
 ## Install Dependencies
 >[!NOTE]
 > You will have to do this step every time the dependencies in `package.xml` files are changed.
