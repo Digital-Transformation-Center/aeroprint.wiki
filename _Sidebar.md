@@ -1,1 +1,1 @@
-- Installation
+- [[Home|home]]
