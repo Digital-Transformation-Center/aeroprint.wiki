@@ -1,2 +1,7 @@
 - [[Getting Started|home#getting-started]]
 - [[Installation|installation]]
+- [[Using Git|contributing#saving-your-work]]
+- [[Writing ROS Scripts|contributing#creating-ros-scripts]]
+- [[Managing Python Dependencies|contributing#adding-dependencies-to-packages]]
+- [[Installing Python Dependencies|running-ros-packages#install-dependencies]]
+- [[Running ROS Packages||running-ros-packages]]
