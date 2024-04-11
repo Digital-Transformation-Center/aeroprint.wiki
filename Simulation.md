@@ -103,3 +103,9 @@ You may now run a ROS script for VOXL, as if you were going to perform live flig
 ```
 ros2 run voxl_offboard_figure8 voxl_offboard_figure8
 ```
+
+>[!TIP]
+> While PX4 HITL is running, the drone will publish to some of the PX4 ROS topics. You can view their outputs with 
+> `ros2 topic echo <topic_name>`. If you want to echo a particular field, you can use grep in the following way:
+> `ros2 topic echo /fmu/out/vehicle_odometry | grep -A 3 "position:"`
+
