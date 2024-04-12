@@ -52,7 +52,7 @@ Some of these services may have been disabled for operations like simulation. Ve
 // TODO
 
 ### Starling Network
-Ensure the Starling and host computer are on the same network. The Starling's network connection mode can be inspected and changed while connected via ADB, using the following command:
+Ensure the Starling and host computer are on the same network. The Starling's network connection mode can be inspected and changed while connected via [ADB](#adb-shell), using the following command:
 ```bash
 voxl-wifi
 
