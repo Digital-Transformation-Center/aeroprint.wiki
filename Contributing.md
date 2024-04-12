@@ -36,7 +36,7 @@ After committing your changes to your local repository, you will want to reflect
 Much of the code written for this project will be done in the form of python ROS nodes. There are necessary steps to follow to get your scripts to run with ROS commands. 
 
 ### ROS Node File Directory
-Files containing the python script for a ROS node will need to be placed in a particular directory to function properly with ROS commands. In the [project file tree](#project-file-tree), you will see files titled `YOUR_HOST_FILE.py` and `YOUR_STARLING_FILE.py`. These represent the location of where ROS source python files should be created in the `src/host/host` and `src/starling/starling` directories, respectively.
+Files containing the python script for a ROS node will need to be placed in a particular directory to function properly with ROS commands. In the [project file tree](#project-file-tree), you will see files titled `YOUR_HOST_FILE.py` and `YOUR_STARLING_FILE.py`. These represent the location of where ROS source python files should be created in the `src/host/host` and `src/starling/starling` directories, respectively. Your package is not shown, it will still follow a similar pattern.
 
 
 #### Project File Tree
