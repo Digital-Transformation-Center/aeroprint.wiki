@@ -7,7 +7,10 @@ If you wish to contribute to this repository, there are several guidelines that 
 The easiest way to connect to this repository is to connect to git via ssh. If you do not know how to do so, follow [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
 ## Branches
-In this repository, the `master` branch is protected, so users will not be able to commit directly to it. To do any work, you must first have an [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) detailing the task, bug, or work you are doing. Open the associated issue on GitHub.com/kuederleR/aeroprint, and navigate to the 'Development' section on the right side of the page. Here, you will be able to create a new branch for the issue, or find an existing branch. 
+>[!WARNING]
+> You should avoid working in the same branch as another person or working in the same branch on multiple computers. If you go to push into the same branch from multiple computers, you will create conflicts in GitHub.
+
+In this repository, the `master` branch is protected, so users will not be able to commit directly to it. To do any work, you must first have an [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) detailing the task, bug, or work you are doing. You can create an issue if one does not exist for what you are working on. Open the associated issue on GitHub.com/kuederleR/aeroprint, and navigate to the 'Development' section on the right side of the page. Here, you will be able to create a new branch for the issue, or find an existing branch. 
 
 On your computer where you wish to edit code, run `git fetch origin` inside of the repository directory to update git with the latest branches.
 
