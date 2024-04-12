@@ -7,9 +7,20 @@ In the VOXL2 command line, switch to the areoprint directory by executing the fo
 ```bash
 cd ~/aeroprint
 ```
+
+Update your local repository with the following command:
+```bash
+git fetch origin
+```
+
 Then, checkout the branch to which you have pushed your code (see [Saving Your Work](https://github.com/kuederleR/aeroprint/wiki/Contributing#saving-your-work)) by executing the following command:
 ```bash
 git checkout <your_branch> # Replace <your_branch> with the id of the branch where you pushed your code.
+```
+
+Now, pull the updated code from the repository:
+```bash
+git pull
 ```
 
 To build and run ROS programs, follow the instructions in [Running ROS Packages](https://github.com/kuederleR/aeroprint/wiki/Running-ROS-Packages). 
