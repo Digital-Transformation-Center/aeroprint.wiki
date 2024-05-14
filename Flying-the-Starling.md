@@ -72,7 +72,8 @@ To use SSH to access the Starling, your computer and the starling must be on the
 ```bash
 ssh root@m0054
 ```
-Alternatively, if the host cannot be resolved, replace `moo54` with the IP address of Starling.
+Alternatively, if the host cannot be resolved, replace `m0054` with the IP address of Starling.
+The root password for Starling is `oelinux123`
 
 ### ADB Shell
 The Android Debug Bridge allows us to access VOXL2 over a serial connection. Connect a USB cable from the host computer to the USB-C port on the back of VOXL2.
