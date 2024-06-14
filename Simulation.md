@@ -98,6 +98,13 @@ voxl-configure-microdds # Select enable \
 && voxl-configure-mpa-to-ros2
 ```
 
+>[!IMPORTANT]
+> If you run a script to fly and nothing happens, you may need to do the following:
+> Enter the shell tab in which the ```voxl-px4-hitl``` and type the command:
+> ```
+> qshell commander mode manual
+> ```
+
 #### Run Ros
 You may now run a ROS script for VOXL, as if you were going to perform live flight. This script must be run within the VOXL shell.
 ```
