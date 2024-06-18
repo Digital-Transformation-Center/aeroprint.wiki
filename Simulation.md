@@ -110,6 +110,7 @@ voxl-configure-microdds # Select enable \
 > - `qshell commander disarm` to disarm
 > - `qshell commander takeoff` to takeoff
 > - `qshell commander land` to land
+> 
 > Sometimes arming, then taking off, then landing will provide a good reset to fix the simulation.
 
 
