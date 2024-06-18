@@ -98,12 +98,20 @@ voxl-configure-microdds # Select enable \
 && voxl-configure-mpa-to-ros2
 ```
 
+#### Sim Responsiveness Issues
 >[!IMPORTANT]
 > If you run a script to fly and nothing happens, you may need to do the following:
 > Enter the shell tab in which the ```voxl-px4-hitl``` and type the command:
 > ```
 > qshell commander mode manual
 > ```
+> Other useful px4 commands include:
+> - `qshell commander arm` to arm the drone
+> - `qshell commander disarm` to disarm
+> - `qshell commander takeoff` to takeoff
+> - `qshell commander land` to land
+> Sometimes arming, then taking off, then landing will provide a good reset to fix the simulation.
+
 
 #### Run Ros
 You may now run a ROS script for VOXL, as if you were going to perform live flight. This script must be run within the VOXL shell.
