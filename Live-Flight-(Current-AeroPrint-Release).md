@@ -54,20 +54,14 @@ There are two services that should be running during live flight, but may be dis
 These services may already be enabled. If they are, you may proceed to the next section. If you are not sure, run ```voxl-inspect-services``` in the VOXL shell, and verify that they are `Enabled` and `Running`. If this is not the case, run the following commands.
 
 >[!IMPORTANT]
-> Run ```adb shell``` to run the following commands on VOXL 2.
+> Run ```ssh root@m0054``` to run the following commands on VOXL 2.
 ```bash
-systemctl disable voxl-px4 \
-&& systemctl disable voxl-qvio-server \
+systemctl enable voxl-px4 \
+&& systemctl enable voxl-qvio-server \
 && sync
 ```
-Then, reboot the Starling.
->[!IMPORTANT]
-> Run ```exit``` in VOXL 2 command line to return to host.
 
-Reboot VOXL 2 from the host.
-```bash
-adb reboot
-```
+Reboot VOXL 2 from the host by running ```reboot```
 
 >[!TIP]
 >Running ```voxl-inspect-services``` in the VOXL command line should output:
@@ -76,26 +70,26 @@ adb reboot
 >voxl2:/$ voxl-inspect-services
 >Scanning services...
 >
- Service Name             |  Enabled  |   Running   |  CPU Usage
--------------------------------------------------------------------
- docker-autorun           | Disabled  | Not Running |  
- modallink-relink         | Disabled  | Not Running |  
- voxl-camera-server       |  Enabled  |   Running   |    49.2%
- voxl-cpu-monitor         |  Enabled  |   Running   |     0.6%
- voxl-dfs-server          | Disabled  | Not Running |  
- voxl-feature-tracker     | Disabled  | Not Running |  
- voxl-flow-server         | Disabled  | Not Running |  
- voxl-imu-server          |  Enabled  |   Running   |     0.1%
- voxl-lepton-server       | Disabled  | Not Running |  
- voxl-mavcam-manager      |  Enabled  |   Running   |     0.0%
- voxl-mavlink-server      |  Enabled  |   Running   |     0.2%
- voxl-microdds-agent      |  Enabled  |   Running   |     0.0%
- voxl-modem               | Disabled  | Not Running |  
- voxl-neopixel-manager    | Disabled  | Not Running |  
- voxl-open-vins-server    | Disabled  | Not Running |  
- voxl-portal              |  Enabled  |   Running   |     0.1%
- voxl-px4-imu-server      | Disabled  | Not Running |  
- voxl-px4                 | Disabled  | Not Running |  
+> Service Name             |  Enabled  |   Running   |  CPU Usage
+>-------------------------------------------------------------------
+> docker-autorun           | Disabled  | Not Running |  
+> modallink-relink         | Disabled  | Not Running |  
+> voxl-camera-server       |  Enabled  |   Running   |    49.2%
+> voxl-cpu-monitor         |  Enabled  |   Running   |     0.6%
+> voxl-dfs-server          | Disabled  | Not Running |  
+> voxl-feature-tracker     | Disabled  | Not Running |  
+> voxl-flow-server         | Disabled  | Not Running |  
+> voxl-imu-server          |  Enabled  |   Running   |     0.1%
+> voxl-lepton-server       | Disabled  | Not Running |  
+> voxl-mavcam-manager      |  Enabled  |   Running   |     0.0%
+> voxl-mavlink-server      |  Enabled  |   Running   |     0.2%
+> voxl-microdds-agent      |  Enabled  |   Running   |     0.0%
+> voxl-modem               | Disabled  | Not Running |  
+> voxl-neopixel-manager    | Disabled  | Not Running |  
+> voxl-open-vins-server    | Disabled  | Not Running |  
+> voxl-portal              |  Enabled  |   Running   |     0.1%
+> voxl-px4-imu-server      | Disabled  | Not Running |  
+> voxl-px4                 | Disabled  | Not Running |  
 > voxl-qvio-server         | Disabled  | Not Running |  
 > voxl-rangefinder-server  | Disabled  | Not Running |  
 > voxl-remote-id           | Disabled  | Not Running |  
@@ -111,7 +105,51 @@ adb reboot
 >
 >```
 >
->Some of these services may have been disabled for operations like simulation. Verify the following services are **Enabled** and **Runnng**:
+>Some of these services may have been disabled for operations like simulation. Verify the following services are **Enabled** and **Running**:
+
+***
+
+### Launch Starling Code
+This terminal tab runs the Starling launch code over the VOXL command line. The Starling launch code receives flight instructions from the host computer over the AeroPrint network.
+>[!IMPORTANT]
+>Open your **first** terminal tab or window, and enter the VOXL shell with ```ssh root@m0054```.
+
+Run
+```bash
+cd ~/aeroprint/
+```
+Then,
+```bash
+source install/setup.bash
+```
+Finally,
+```bash
+ros2 launch starling starling_launch.py
+```
+
+***
+
+### Launch Host Code
+This terminal tab runs the AeroPrint GUI on the host computer. The AeroPrint GUI sends flight instructions from the host computer to the Starling over the AeroPrint network
+>[!IMPORTANT]
+>Open your **second** terminal tab or window. You **DO NOT** need to enter the VOXL shell with ```ssh root@m0054```.
+
+Run
+```bash
+cd ~/aeroprint/
+```
+Then,
+```bash
+source install/setup.bash
+```
+Finally,
+```bash
+ros2 launch host host_launch.py
+```
+
+
+
+
 
 
 
