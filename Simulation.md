@@ -39,6 +39,9 @@ wget https://storage.googleapis.com/modalai_public/modal_dockers/voxl-gazebo-doc
 
 #### **(a)** Connect a USB-C cable to the VOXL2 board.
 This connection allows us to access VOXL2 over a wired connection using Android Debug Bridge (ADB).
+>[!NOTE]
+>There is a known issue with using ADB shell and VOXL with a USB-C to C cable. You may have to use a USB-A to C cable for this connection for it to function properly.
+
 #### **(b)** Connect the USB-to-TTL JST connector to the ESC connector on the VOXL2. 
 This connection allows the flight controller to send px4 flight instructions to the Gazebo flight simulator software.
 In the case of our wiring, the connection from the USB TTL cable to the JST connector should be as follows:
