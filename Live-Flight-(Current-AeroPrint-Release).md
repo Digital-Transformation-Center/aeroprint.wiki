@@ -24,8 +24,14 @@
 ***
 
 ### Hardware
+
+<img src="https://github.com/Digital-Transformation-Center/aeroprint/assets/126088424/a7f043e3-1606-42d4-bf79-07de4c448590" width=25% height=25%>
+
 #### **(a)** Connect the onboard JST connector to the ESC connector on the VOXL2. 
-This connection allows the flight controller to send px4 flight instructions
+This connection allows the flight controller to send px4 flight instructions.
+
+<img src="https://github.com/Digital-Transformation-Center/aeroprint/assets/126088424/0674e66d-775f-44e4-86ad-00192af6da6a" width=25% height=25%>
+
 #### **(b)** Connect the Starling to power.
 Slot the battery into the battery cage on the underbelly of the drone. Connect the battery's XT60 cable to the Starling's XT60 port and tuck behind the 3D printed bracket. Tuck the miscellaneous battery cable into the space next to the XT60 cable connection.
 At this point all hardware connections are made.
