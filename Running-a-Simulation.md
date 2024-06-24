@@ -1,5 +1,5 @@
-# Simulation
-ModalAI provides a containerized simulation environment that allow for Hardware In The Loop (HITL) simulation.
+## Background
+ModalAI provides a containerized simulation environment that allow for Hardware In The Loop (HITL) simulation. By using this tool, new features and bug fixes can be tested before real world implementation.
 
 ## Prerequisites
 > - Docker is installed and running
