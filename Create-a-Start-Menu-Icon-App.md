@@ -16,7 +16,7 @@ sudo apt-get install --no-install-recommends gnome-panel
 Type=Application
 Terminal=true
 Name=aeroprint
-Icon=/home/user/aeroprint/src/host/images/splash.png
+Icon=/home/user/aeroprint/src/host/images/icon2.png
 Exec=/home/user/aeroprint/aeroprint.bash'
 ```
 
