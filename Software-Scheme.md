@@ -18,8 +18,8 @@ As this project grows, more and more packages will be required to run the applic
 |Package Name|Version|URL|Package(s)|Use|ROSdep Package Name|Added to Package(s)|
 |---|---|---|---|---|---|---|
 |Ros2|Foxy|[Ros2 Foxy](https://docs.ros.org/en/foxy/Installation.html)|Host, Starling, Printer|Communication middleware|rclpy|:heavy_check_mark:|
-|PyQt5|5.15.10|[PyQt5](https://pypi.org/project/PyQt5/)|Host|Graphical User Interface|pyqt5-dev-tools|:heavy_check_mark:|
+|PyQt5|5.15.10|[PyQt5](https://pypi.org/project/PyQt5/)|Host|Graphical User Interface|python3-pyqt5|:heavy_check_mark:|
 |Numpy|1.26.4|[Numpy](https://pypi.org/project/numpy/)|Host, Starling|Data operations|python3-numpy|:x:|
-|Open3D|0.15.0|[Open3D](https://pypi.org/project/open3d/)|Starling, Host|3D operations|:x:|
+|Open3D|0.15.0|[Open3D](https://pypi.org/project/open3d/)|Starling, Host|3D operations|python3-open3d|:x:|
 |PrusaLinkPy|2.1.0|[PrusaLinkPy](https://pypi.org/project/PrusaLinkPy/)|Printer|Printer control|:x:|
 
