@@ -41,3 +41,7 @@ This is a table of packages imported by each node, as defined in the above table
 |Host/PC Post Processor|rclpy, std_msgs, numpy, open3d|
 |Host/Mesher|rclpy, std_msgs, open3d, trimesh|
 
+## User Interface Map and Software Process Diagram
+A mapping has been made in LucidChart for both the user interface, and the internal software processes. 
+
+[View LucidChart Diagram](https://lucid.app/documents/embedded/ea77b306-6f95-4b6d-a9c0-d4801a26de2f?invitationId=inv_483b8252-3e6d-4dbf-b198-f05aeb695d09#)
