@@ -14,10 +14,10 @@ These are the nodes, or scripts, that are present in AeroPrint v1.0.0. These nod
 These dependencies are apt packages or are otherwise available via rosdep. See 
 As this project grows, more and more packages will be required to run the application. This document is meant to keep an up-to-date list of all necessary dependencies, their versions, how to install them, and where they come from. Please refer to this document and update it when adding or managing project dependencies. 
 
-## Python Packages
+## Packages
 |Package Name|Version|URL|Package(s)|Use|ROSdep Package Name|Added to Package(s)|
 |---|---|---|---|---|---|---|
-|Ros2|Foxy|[Ros2 Foxy](https://docs.ros.org/en/foxy/Installation.html)|Host, Starling, Printer|Communication middleware|rclpy|:heavy_check_mark:|
+|Ros2|Foxy|[Ros2 Foxy](https://docs.ros.org/en/foxy/Installation.html)|Host, Starling, Printer|Communication middleware|N/A|:heavy_check_mark:|
 |PyQt5|5.15.10|[PyQt5](https://pypi.org/project/PyQt5/)|Host|Graphical User Interface|python3-pyqt5|:heavy_check_mark:|
 |Numpy|1.26.4|[Numpy](https://pypi.org/project/numpy/)|Host, Starling|Data operations|python3-numpy|:x:|
 |Open3D|0.15.0|[Open3D](https://pypi.org/project/open3d/)|Starling, Host|3D operations|python3-open3d|:x:|
