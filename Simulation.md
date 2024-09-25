@@ -133,7 +133,7 @@ voxl-px4-hitl
 ### Launch Gazebo
 This terminal tab runs the Gazebo flight simulator container. 
 >[!IMPORTANT]
->Open your **second** terminal tab or window, and enter the VOXL shell with ```adb shell```.
+>Open your **second** terminal tab or window, and run xhost on the host computer (Do not enter VOXL).
 
 Run
 ``` bash
