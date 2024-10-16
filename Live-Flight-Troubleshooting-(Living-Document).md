@@ -22,120 +22,85 @@ Approx. Documentation (document as much as possible) - 2-10 minutes
 				
 			
  ## Bug issues
-Issue being dealt with       (Short description of issues)
-
-Flight inputs       [Inputs to GUI]
-
-Description of intended path       [Flight path description]
-
-Description of error       [Restate issues with more detail]
-
-Modifications made or cause of error       [What was changed from last flight to cause error if known]
-
-Remedy to fix issue       [Correction of code/startup/controller/environment from above error]
-
-Did the problem repeat?       [Did the problem Repeat? (Yes/No) if yes add description]
-
-New bugs?       [Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
-
-Additional notes       [Space for additional notation]
+* **Issue being dealt with:**      [Short description of issues]
+* **Flight inputs:**      [Inputs to GUI]
+* **Description of intended path:**      [Flight path description]
+* **Description of error:**       [Restate issues with more detail]
+* **Modifications made or cause of error:**       [What was changed from last flight to cause error if known]
+* **Remedy to fix issue:**     [Correction of code/startup/controller/environment from above error]
+* **Did the problem repeat?:**      [Did the problem Repeat? (Yes/No) if yes add description]
+* **New bugs?:**      [Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
+* **Additional notes:**      [Space for additional notation]
 
 
  ## Upgrades
-Upgrade desired				[Short description of improvements]
-
-Flight inputs					[Inputs to GUI]
-
-Description of intended path	[Flight path description]
-
-Description of upgrade		[Restate improvements with more detail]
-
-Modifications made 		[What was changed from last flight]
-
-Did the upgrade work?		[Did the upgrade work as intended? (Yes/No) if No add description]
-
-New bugs?		[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
-
-Additional notes	[Space for additional notation]
+* **Upgrade desired:**				[Short description of improvements]
+* **Flight inputs:**					[Inputs to GUI]
+* **Description of intended path:**	[Flight path description]
+* **Description of upgrade:**		[Restate improvements with more detail]
+* **Modifications made:** 		[What was changed from last flight]
+* **Did the upgrade work?:**		[Did the upgrade work as intended? (Yes/No) if No add description]
+* **New bugs?:**		[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
+* **Additional notes:**	[Space for additional notation]
 
 
 ## Upgrade/Bug issues
-Upgrade/Issue being dealt with			[Short description of issues]
-
-Flight inputs					[Inputs to GUI]
-
-Description of intended path			[Flight path description]
-
-Description of error				[Restate issues with more detail]
-
-Modifications made or cause of error		[What was changed from last flight to cause error if known]
-
-Remedy to fix issue				[Correction of code/startup/controller/environment from above error]
-
-Did the problem repeat?			[Did the problem Repeat? (Yes/No) if yes add description]
-
-Did the change work?				[Did intended change work (Yes/No) if No add description]
-
-New bugs?			[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
-
-Additional notes				[Space for additional notation]
+* **Upgrade/Issue being dealt with:**			[Short description of issues]
+* **Flight inputs:**					[Inputs to GUI]
+* **Description of intended path:**			[Flight path description]
+* **Description of error:**				[Restate issues with more detail]
+* **Modifications made or cause of error:**		[What was changed from last flight to cause error if known]
+* **Remedy to fix issue:**				[Correction of code/startup/controller/environment from above error]
+* **Did the problem repeat?:**			[Did the problem Repeat? (Yes/No) if yes add description]
+* **Did the change work?:**				[Did intended change work (Yes/No) if No add description]
+* **New bugs?:**			[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
+* **Additional notes:**				[Space for additional notation]
 
 
 
 ## Repeatability
-Description of intended path			[Flight path description]
-
-Flight inputs					[Inputs to GUI]
-
-Repeat the last run?				[Did it repeat the last run? (Yes/No) if No add description]
-
-New bugs?			[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
-
-Additional notes				[Space for additional notation]
+* **Description of intended path:**			[Flight path description]
+* **Flight inputs:**					[Inputs to GUI]
+* **Repeat the last run?:**				[Did it repeat the last run? (Yes/No) if No add description]
+* **New bugs?:**			[Were there any new bugs introduced on the test flight (Yes/No) If yes add description and make new issue]
+* **Additional notes:**				[Space for additional notation]
 
 
 ### Current issue
-Error message about nodes. -will look into later
+Error message about nodes. (None issue - WARN does not stop from running)
 
-[custom-pc-pub-2] [WARN] [1722983592.276162776] [rcl.logging_rosout]: Publisher already registered for provided node name. If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[custom-pc-pub-2] [WARN] [1722983592.276162776] [rcl.logging_rosout]: Publisher already registered for provided node name. 
+
+If this is due to multiple nodes with the same name then all logs for that logger name will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the ros topic.
 
 
 
 
 
 ### Current known bugs
-Spins on take off
-
-Unpredictable flight path
-
-Controller/flight path combo issue (Drone shakes mid air)
-
-Arms but no flight
-
-Does not arm
-
-Double variables in flight path code (shakes mid-air)
+* Spins on take off
+* Unpredictable flight path
+* Controller/flight path combo issue (Drone shakes mid air)
+* Arms but no flight
+* Does not arm
+* Double variables in flight path code (shakes mid-air)
 
 
 
-### Possible new bugs: Very intermitent
-Spins on take off Drone / shakes mid-air on take off 
-
-Shakes mid-air but is able to complete flight path - does not shake as bad as double variable issue.
+### Possible new bugs: Very intermittent
+* Spins on take off Drone / shakes mid-air on take off 
+* Shakes mid-air but is able to complete flight path - does not shake as bad as double variable issue.
 
 
 
 
 
 
-### Flight path improvment goals
-Flight speed
-
-Pauses in flight path
-
-Change radius during pauses
-
-Point cloud distance
+### Flight path improvement goals
+* Flight speed
+* Pauses in flight path
+* Change radius during pauses
+* Point cloud distance
 
 
 
@@ -144,229 +109,179 @@ Point cloud distance
 # Crashes/Repairs
 			
 ### July 22 2024
-Crash description:		Multiple hard landings probably was the cause
-
-Problem:    			Time of flight sensor came unplugged. Would not fly path
-
-Suggested fix:			Re-attach disconnected part
-
-Actual fix:	Re-attached part but noticed we do not have a repair kit. Needed to be very careful with ribbon cables. cables start at $50
-
-Did it work:			Yes
-
-Notes:		Need to find out about getting a repair kit. ex: long thin needle nose pliers, allen wrench, screwdrivers, pick set,  			
+> * **Crash description:**		Multiple hard landings probably was the cause 
+> * **Problem:**   			Time of flight sensor came unplugged. Would not fly path 
+> * **Suggested fix:**			Re-attach disconnected part 
+> * **Actual fix:**	Re-attached part but noticed we do not have a repair kit. Needed to be very careful with ribbon cables. cables start at 0 
+> * **Did it work:**			Yes 
+> * **Notes:**		Need to find out about getting a repair kit. ex: long thin needle nose pliers, allen wrench, screwdrivers, pick set,  			
 			
 ### July 24 2024
 
-Crash description:		Dropped controller on hard floor
-
-Problem:    			Left joystick does not center up/down
-
-Suggested fix:			Replace joystick
-
-Actual fix:			N/A
-
-Did it work:			N/A
-
-Notes: 	 Part is only availible from Chinese sellers. Ebay $30~ Ali $8.50~ Not many suppliers. Will take about 2-4 weeks shipping
+> * **Crash description:**		Dropped controller on hard floor
+> * **Problem:**  			Left joystick does not center up/down
+> * **Suggested fix:**			Replace joystick
+> * **Actual fix:**			N/A
+> * **Did it work:**			N/A
+> * **Notes:** 	 Part is only available from Chinese sellers. Ebay 0~ Ali .50~ Not many suppliers. Will take about 2-4 weeks shipping
 
 ### July 24 2024
-Crash descrition:Hard fall from 9-10 feet. Unpredictable fligh path issue - flew staight up to rafters in the ceiling used kill switch to shut off.
-
-Problem:    The left side legs of the drone broke off. Clean shear break on both legs at the place were the screw mount changes to the leg. 
-
-Suggested fix:			Re-print new legs on 3D-printer using files from modalAI (need to locate the files)
-
-Actual fix:	Superglued the legs back. Repair did not seem strong enough. Went to hardware store got 2-part JB-Weld and finished repair. wrapped in black tape as well 
-
-Did it work:			Yes currently. Will need to locate files for 3D printer
-
-Notes: 			Temporary repair but is holding up fine for now.
+> * **Crash description:** Hard fall from 9-10 feet. Unpredictable flight path issue - flew straight up to rafters in the ceiling used kill switch to shut off.
+> * **Problem:**    The left side legs of the drone broke off. Clean shear break on both legs at the place were the screw mount changes to the leg. 
+> * **Suggested fix:**			Re-print new legs on 3D-printer using files from ModalAI (need to locate the files)
+> * **Actual fix:**	Super glued the legs back. Repair did not seem strong enough. Went to hardware store got 2-part JB-Weld and finished repair. wrapped in black tape as well 
+> * **Did it work:**			Yes currently. Will need to locate files for 3D-printer
+> * **Notes:** 			Temporary repair but is holding up fine for now.
 
 
 ### July 26 2024
 
-Crash descrition: Upon start-up preparing to Demo it spun 180 degrees on take-off (known bug but usually flys correct path) and went into the wall
-
-Problem:    			Top plastic arch that hold gps  
-
-Suggested fix:			Re-print new Arch on 3D-printer using files from modalAI (need to locate the files)
-
-Actual fix:			Superglued the arch back. 
-
-Did it work:			Yes - But installed arch backwards (documented) 
-
-Notes: 			Temporary repair but is holding up fine for now.
+> * **Crash description:** Upon start-up preparing to Demo it spun 180 degrees on take-off (known bug but usually flys the correct path) and went into the wall
+> * **Problem:**    			Top plastic arch that hold gps  
+> * **Suggested fix:**			Re-print new Arch on 3D-printer using files from modalAI (need to locate the files)
+> * **Actual fix:**			Superglued the arch back. 
+> * **Did it work:**			Yes - But installed arch backwards (documented) 
+> * **Notes:** 			Temporary repair but is holding up fine for now.
 
 
 ### July 26 2024
 
-Crash descrition:		Experimenting with flight path durability. Drone flew into object and then flew in undetermined path
-
-Problem:    			Object got in the way of the flight path and caused a light crash. Time of flight sensor came unplugged
-
-Suggested fix:			Plug sensor back in
-
-Actual fix:			Plugged sensor back in
-
-Did it work:			Yes
-
-Notes: 	When the sensor came unplugged it was no able to find its path and flew unpredictably. During flight the drone itself is durable to strong wind and pushes to the frame
+> * **Crash description:**		Experimenting with flight path durability. Drone flew into object and then flew in undetermined path
+> * **Problem:**    			Object got in the way of the flight path and caused a light crash. Time of flight sensor came unplugged
+> * **Suggested fix:**			Plug sensor back in
+> * **Actual fix:**			Plugged sensor back in
+> * **Did it work:**			Yes
+> * **Notes:** 	When the sensor came unplugged it was no able to find its path and flew unpredictably. During flight the drone itself is durable to strong wind and pushes to the frame
 
 
 ### August 14 2024
-Crash descrition:		Drone started to wander on takeoff and had a hard landing. super-glued drone leg broke off again
-
-Problem:    			New bugs introduced trying to clean up code
-
-Suggested fix:			2 part epoxy instead of superglue
-
-Actual fix:			Took drone home to do repair and let epoxy sit overnight
-
-Did it work:			Yes
-
-Notes: 			Will need to print out new drone legs when possible. 
+> * **Crash description:**		Drone started to wander on takeoff and had a hard landing. super-glued drone leg broke off again
+> * **Problem:**    			New bugs introduced trying to clean up code
+> * **Suggested fix:**			2 part epoxy instead of superglue
+> * **Actual fix:**			Took drone home to do repair and let epoxy sit overnight
+> * **Did it work:**			Yes
+> * **Notes:** 			Will need to print out new drone legs when possible. 
 
 
 ### August 21 2024
 
-Crash descrition:		Uncontrolled flight. crashed into rafters. would not stop. had to stop with foot
-
-Problem:    			Unsure. tried to update code
-
-Suggested fix:			replace motor and propellers
-
-Actual fix:			-
-
-Did it work:			-
-
-Notes: 			
+> * **Crash description:**		Uncontrolled flight. crashed into rafters. would not stop. had to stop with foot
+> * **Problem:**    			Unsure. tried to update code
+> * **Suggested fix:**			replace motor and propellers
+> * **Actual fix:**			-
+> * **Did it work:**			-
+> * **Notes:**			
 
 # Start of Documentation
 
 ## July 23 2024
-###1. Bug issue
-Issue being delt with				Try and fly one circle	
-
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-
-Description of intended path			Original circular path - 1 circle
-
-Description of error				kept increasing altitude. did not attempt flight path. 
-
-Modifications made or cause of error		one circle flight path. ready button may have been pressed twice
-
-Remedy to fix issue				will try again but only hit ready once
-
-Did the problem repeat?			No
-
-New bugs?					Yes - combo input issue
-
-Additional notes				N/A
+### 1. Bug issue
+> * **Issue being dealt with:**			Try and fly one circle	
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 1 circle
+> * **Description of error:**				kept increasing altitude. did not attempt flight path. 
+> * **Modifications made or cause of error:**		one circle flight path. ready button may have been pressed twice
+> * **Remedy to fix issue:**				will try again but only hit ready once
+> * **Did the problem repeat?:**			No
+> * **New bugs?:**					Yes - combo input issue
+> * **Additional notes:**				N/A
 
 
-### 2. Bug issue---
-Issue being delt with				combo input issue / try and fly one circle	
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 1 circle
-Description of error				Flew more than one circle
-Modifications made or cause of error		Possible error in code
-Remedy to fix issue				Will try 2 circles
-Did the problem repeat?			Yes - Flew 3 circles
-New bugs?					No
-Additional notes				N/A
+### 2. Bug issue
+> * **Issue being dealt with:**				combo input issue / try and fly one circle	
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 1 circle
+> * **Description of error:**				Flew more than one circle
+> * **Modifications made or cause of error:**		Possible error in code
+> * **Remedy to fix issue:**				Will try 2 circles
+> * **Did the problem repeat?:**			Yes - Flew 3 circles
+> * **New bugs?:**					No
+> * **Additional notes:**				N/A
 
 
-3.
-			---Bug issue---
-Issue being delt with				Did not fly correct amount circles	
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 2 circles
-Description of error				Flew 3 circle path instead of 2 as programmed
-Modifications made or cause of error		Unknown
-Remedy to fix issue				complete restart of drone
-Did the problem repeat?			N/A - No flight / Did not arm
-New bugs?					Yes - Did not arm
-Additional notes				N/A
+### 3. Bug issue
+> * **Issue being dealt with:**				Did not fly correct amount circles	
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 2 circles
+> * **Description of error:**				Flew 3 circle path instead of 2 as programmed
+> * **Modifications made or cause of error:**		Unknown
+> * **Remedy to fix issue:**				complete restart of drone
+> * **Did the problem repeat?:**			N/A - No flight / Did not arm
+> * **New bugs?:**					Yes - Did not arm
+> * **Additional notes:**				N/A
 
-4.
-			---Bug issue---
-Issue being delt with				Did not arm / Did not fly correct amount of circles	
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 2 circles
-Description of error				Needed to press ready button multiple times 
-Modifications made or cause of error		Full restart and did a git pull, colcon build
-Remedy to fix issue				Full restart
-Did the problem repeat?			No
-New bugs?					Yes - Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work
-Additional notes				N/A
+### 4. Bug issue
+> * **Issue being dealt with:**				Did not arm / Did not fly correct amount of circles	
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 2 circles
+> * **Description of error:**				Needed to press ready button multiple times 
+> * **Modifications made or cause of error:**		Full restart and did a git pull, colcon build
+> * **Remedy to fix issue:**				Full restart
+> * **Did the problem repeat?:**			No
+> * **New bugs?:**					Yes - Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work:
+> * **Additional notes:**				N/A
 
-5.
-			---Bug issue---
-Issue being delt with				Needed to press ready button multiple times / killswitch did not work	
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 2 circles
-Description of error				When pressing ready the drone did not arm and after it was pressed multiple times it flew intended path but killswitch did not work upon landing
-Modifications made or cause of error		Unknown
-Remedy to fix issue				Full restart
-Did the problem repeat?			No
-New bugs?					Yes - Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work
-Additional notes				N/A
+### 5. Bug issue
+> * **Issue being dealt with:**				Needed to press ready button multiple times / killswitch did not work	
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 2 circles
+> * **Description of error:**				When pressing ready the drone did not arm and after it was pressed multiple times it flew intended path but killswitch did not work upon landing
+> * **Modifications made or cause of error:**		Unknown
+> * **Remedy to fix issue:**				Full restart
+> * **Did the problem repeat?:**			No
+> * **New bugs?:**					Yes - Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work
+> * **Additional notes:**				N/A
 
-6.
-			---Bug issue---
-Issue being delt with				Need to press ready button multiple times
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 2 circles
-Description of error				Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work
-Modifications made or cause of error		Unknown
-Remedy to fix issue				Full restart
-Did the problem repeat?			Yes - pressed arm twice and had combo path problem. Kill switch worked	Note: I belive issue was caused by the combo path issue 
-New bugs?					No	
-Additional notes				N/A		
+### 6. Bug issue
+> * **Issue being dealt with:**				Need to press ready button multiple times
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 2 circles
+> * **Description of error:**				Pressed ready button multiple times but would not arm unless it was pressed multiple times / **kill switch did not work:**
+> * **Modifications made or cause of error:**		Unknown
+> * **Remedy to fix issue:**				Full restart
+> * **Did the problem repeat?:**			Yes - pressed arm twice and had combo path problem. Kill switch worked	Note: I belive issue was caused by the combo path issue 
+> * **New bugs?:**					No	
+> * **Additional notes:**				N/A		
 
-7.
-			---Bug issue---
-Issue being delt with				Combo flight path issue
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 2 circles
-Description of error				Drone flew 1/2 circle and started to shake needed to press ready button twice
-Modifications made or cause of error		Unknown
-Remedy to fix issue				full restart / re-read documentation on controller settings / re-read git wiki on git pull/fetch 	Note: Was not using git fetch command correctly / 							ModalAI https://www.youtube.com/watch?v=Cpbbye3Z6co says toggle pushed down is manual flight mode, middle is position flight mode, full up is figure 8
-Did the problem repeat?			No
-New bugs?					Yes - Flew 3 circle path when last flight was 2
-Additional notes				N/A
+### 7. Bug issue
+> * **Issue being dealt with:**				Combo flight path issue
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 2 circles
+> * **Description of error:**				Drone flew 1/2 circle and started to shake needed to press ready button twice
+> * **Modifications made or cause of error:**		Unknown
+> * **Remedy to fix issue:**				full restart / re-read documentation on controller settings / re-read git wiki on git pull/fetch 	
+> * **Note:** Was not using git fetch command correctly / 	ModalAI https://www.youtube.com/watch?v=Cpbbye3Z6co says toggle pushed down is manual flight mode, middle is position flight mode, full up is figure 8
+> * **Did the problem repeat?:**			No
+> * **New bugs?:**					Yes - Flew 3 circle path when last flight was 2
+> * **Additional notes:**				N/A
 
-8.
-			---Bug issue---
-Issue being delt with				Number of attempted circles
-Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
-Description of intended path			Original circular path - 4 circles
-Description of error				Was not flying the correct number of circles which has been an intermitent issue
-Modifications made or cause of error		Changed number of circles from 2 -> 4 / was typing git commands in the wrong order. 
-Remedy to fix issue				typed all commands in the correct order
-Did the problem repeat?			No
-New bugs?					Yes - Shook while spinning similar to combo issue but flew a perfect path besides that. Will retry exactly to see if it is predictable
-Additional notes				N/A
+### 8. Bug issue
+> * **Issue being dealt with:**				Number of attempted circles
+> * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
+> * **Description of intended path:**			Original circular path - 4 circles
+> * **Description of error:**				Was not flying the correct number of circles which has been an intermitent issue
+> * **Modifications made or cause of error:**		Changed number of circles from 2 -> 4 / was typing git commands in the wrong order. 
+> * **Remedy to fix issue:**				typed all commands in the correct order
+> * **Did the problem repeat?:**			No
+> * **New bugs?:**					Yes - Shook while spinning similar to combo issue but flew a perfect path besides that. Will retry exactly to see if it is predictable
+> * **Additional notes:**				N/A
 
-9.
-			---Bug issue---
-Issue being delt with				Retrying the same exact flight path as previous run to see if new bug is predictable
-Flight inputs					N/A
-Description of intended path			Original circular path - 4 circles
-Description of error				Retrying flight path to see if drone repeats the same issue
-Modifications made or cause of error		Nothing
-Remedy to fix issue				N/A
-Did the problem repeat?			N/A
-New bugs?					N/A - Drone battery died. 4 circles is a long flight path. Retry this step again.
-Additional notes				N/A
+### 9. Bug issue
+> * **Issue being dealt with:**				Retrying the same exact flight path as previous run to see if new bug is predictable
+> * **Flight inputs:**					N/A
+> * **Description of intended path:**			Original circular path - 4 circles
+> * **Description of error:**				Retrying flight path to see if drone repeats the same issue
+> * **Modifications made or cause of error:**		Nothing
+> * **Remedy to fix issue:**				N/A
+> * **Did the problem repeat?:**			N/A
+> * **New bugs?:**					N/A - Drone battery died. 4 circles is a long flight path. Retry this step again.
+> * **Additional notes:**				N/A
 
 
 
--------------------------------------------------------------------------------------------------------------------------------------------------------			July 24 2024
-10.
-			---Bug issue---
-Issue being delt with				Retrying the same exact flight path as previous run to see if new bug is predictable
+# July 24 2024
+### 10. Bug issue---
+Issue being dealt with				Retrying the same exact flight path as previous run to see if new bug is predictable
 Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
 Description of intended path			Original circular path - 4 circles
 Description of error				Retrying flight path to see if drone repeats the same issue
@@ -378,7 +293,7 @@ Additional notes				N/A
 
 11.
 			---Bug issue---
-Issue being delt with				Changing flight path to 2 circles and increase rate
+Issue being dealt with				Changing flight path to 2 circles and increase rate
 Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
 Description of intended path			Original circular path - 2 circles
 Description of error				Want to lowere the number of cirlces to 2 to save battery also I want to change the speed
@@ -391,7 +306,7 @@ Additional notes				N/A
 	--------------------------------------------------------------------------------------------------------------------------------------------------------		July 25 2024
 12.
 			---Bug issue---
-Issue being delt with				Flight repeatability
+Issue being dealt with				Flight repeatability
 Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
 Description of intended path			Original circular path - 2 circles / rate changed
 Description of error				Flight path keeps having issues
@@ -406,7 +321,7 @@ Additional notes				N/A
 			--------Practice for demo / No changes, just running same code over and over-------- 
 13.
 			---Bug issue---
-Issue being delt with				Fly around a person safely
+Issue being dealt with				Fly around a person safely
 Flight inputs					null radius=1.1 height=1.6 min_height=0.1 printer=no
 Description of intended path			Flys original 3 circle path around a person safely
 Description of error				Make sure the drone can fly around someone with out hitting them or a wall
@@ -426,12 +341,10 @@ Additional notes				N/A
 	
 	-----Demo no flight issue----- 
 	Problem for flight during demo could be a network issue. The area we demonstrating had never been tested before. (Drone battery died the night before demo so we did not test)
-		During demo failure we quickly moved the drone to dtc office without unplugging router and was able to arm and take-off. Tried to demo a second time before the rest of the team 		finished presenting. 
+		During demo failure we quickly moved the drone to another room without unplugging the router and was able to arm and take-off. Tried to demo a second time before the rest of the team finished presenting but was unable to fly in demo space. 
 		
 		-----repair-----	
 	Superglued to plastic arch - repair seems to be good enough 
-
-	Brendons possible last week on the Aeroprint project (Needs to check with his boss - Sinclair UAS) He may be replaced with another Sinclair UAS employee***
 	
 
 	-----------------------------------------------------------------------------------------------------------------------------------------------		July 29 2024 - August 02 2024
