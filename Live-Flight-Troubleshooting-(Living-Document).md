@@ -242,22 +242,30 @@ Did it work:			-
 
 Notes: 			
 
-	--------------------------------------------------------------------------------------------------------------------------------------------------------		July 23 2024
-1. 
-			---Bug issue---
+# Start of Documentation
+
+## July 23 2024
+###1. Bug issue
 Issue being delt with				Try and fly one circle	
+
 Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
+
 Description of intended path			Original circular path - 1 circle
+
 Description of error				kept increasing altitude. did not attempt flight path. 
+
 Modifications made or cause of error		one circle flight path. ready button may have been pressed twice
+
 Remedy to fix issue				will try again but only hit ready once
+
 Did the problem repeat?			No
+
 New bugs?					Yes - combo input issue
+
 Additional notes				N/A
 
 
-2.
-			---Bug issue---
+### 2. Bug issue---
 Issue being delt with				combo input issue / try and fly one circle	
 Flight inputs					null radius=0.6 height=0.4 min_height=0.1 printer=no
 Description of intended path			Original circular path - 1 circle
