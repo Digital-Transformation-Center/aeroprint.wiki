@@ -20,7 +20,7 @@ wget https://storage.googleapis.com/modalai_public/modal_dockers/voxl-gazebo-doc
 
 ***
 
-## Flight Simulation Instructions
+## Flight Simulation Instructions (HITL)
 1) [Make Hardware Connections](#hardware)
 2) [Make Network Connection](#network)
 3) [Disable and Enable Select Starling Services](#manage-services)
