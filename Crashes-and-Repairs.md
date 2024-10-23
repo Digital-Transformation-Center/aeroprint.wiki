@@ -6,6 +6,7 @@ Crashes and parts breaking is a part of the development process. If the kill-swi
 NOTE: If the GPS modual mount is removed it is possible to install it backwards and the wire terminal will fit into the wrong slot. This will cause the drone to not respond to any inputs but will show it is connected to the controller and VOXL. 
 
 
+![image](https://github.com/user-attachments/assets/f8ac0325-36b7-4993-904b-d1edd53d29f9)
 
 		
 ### July 22 2024
