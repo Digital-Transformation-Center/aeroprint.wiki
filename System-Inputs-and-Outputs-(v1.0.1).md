@@ -95,12 +95,18 @@ In practice $z_{safety}$ should be considered the minimum ceiling height require
 ### File System Outputs
 When the `ready` button is pressed, the following file tree will be created:
 ```
-select_dataset
-|-- `datasets`
-|   |-- scan_title
-|   |   |-- `images`
-|   |    -- `pointclouds`
-|    -- `model`
+resources_file_path
+|-- select_dataset
+|   |-- `datasets`
+|   |   |-- scan_title
+|   |   |   |-- `images`
+|   |   |   |   |-- Generated image files (.jpg)
+|   |   |   |-- `pointclouds`
+|   |   |   |   |-- Generated pcd files (.pcd)
+|   |   |   |   |-- Combined pcd (combined_filtered.pcd)
+|   |   |   |   |-- Output mesh (output.stl)
+|   |   |-- `model`
+|   |   |   |-- 'model.keras'
 ```
 An important aspect to consider is the file storage size which will be occupied by the scan. The following calculations can be done to determine the number of files in each directory and how much storage those outputs will take. 
 
