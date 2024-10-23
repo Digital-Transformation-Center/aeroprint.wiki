@@ -43,7 +43,7 @@ NOTE: If the GPS modual mount is removed it is possible to install it backwards 
 > * **Actual fix:**			Superglued the arch back. 
 > * **Did it work:**			Yes - But installed arch backwards (documented) 
 > * **Notes:** 			Temporary repair but is holding up fine for now.
-This link takes you to the page of the wiki with the CAD files
+> This link takes you to the page of the wiki with the CAD files
 https://github.com/Digital-Transformation-Center/aeroprint/wiki/Starling-(Drone)-Related-Documents
 
 ### July 26 2024
