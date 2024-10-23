@@ -2,6 +2,11 @@
 This page is for documenting any crashes and repairs as needed. 
 # DO NOT RISK BODILY HARM OR INJURY
 Crashes and parts breaking is a part of the development process. If the kill-switch on the controller and computer do not shut of the drone find a safe way to contain it until the motors stop. Please ensure if giving a demonstration that viewers are at a minimum 1 meter away. 
+## Reference images if the drone needs disassembled. 
+NOTE: If the GPS modual mount is removed it is possible to install it backwards and the wire terminal will fit into the wrong slot. This will cause the drone to not respond to any inputs but will show it is connected to the controller and VOXL. 
+
+
+
 		
 ### July 22 2024
 > * **Crash description:**		Multiple hard landings probably was the cause 
@@ -23,10 +28,11 @@ Crashes and parts breaking is a part of the development process. If the kill-swi
 ### July 24 2024
 > * **Crash description:** Hard fall from 9-10 feet. Unpredictable flight path issue - flew straight up to rafters in the ceiling used kill switch to shut off.
 > * **Problem:**    The left side legs of the drone broke off. Clean shear break on both legs at the place were the screw mount changes to the leg. 
-> * **Suggested fix:**			Re-print new legs on 3D-printer using files from ModalAI (need to locate the files)
+> * **Suggested fix:**			Re-print new legs on 3D-printer using files from ModalAI
 > * **Actual fix:**	Super glued the legs back. Repair did not seem strong enough. Went to hardware store got 2-part JB-Weld and finished repair. wrapped in black tape as well 
-> * **Did it work:**			Yes currently. Will need to locate files for 3D-printer
+> * **Did it work:**			Yes currently. Will need to locate files for 3D-printer 
 > * **Notes:** 			Temporary repair but is holding up fine for now.
+
 
 
 ### July 26 2024
@@ -37,7 +43,8 @@ Crashes and parts breaking is a part of the development process. If the kill-swi
 > * **Actual fix:**			Superglued the arch back. 
 > * **Did it work:**			Yes - But installed arch backwards (documented) 
 > * **Notes:** 			Temporary repair but is holding up fine for now.
-
+This link takes you to the page of the wiki with the CAD files
+https://github.com/Digital-Transformation-Center/aeroprint/wiki/Starling-(Drone)-Related-Documents
 
 ### July 26 2024
 
