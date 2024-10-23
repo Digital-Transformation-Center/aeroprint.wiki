@@ -7,6 +7,7 @@ NOTE: If the GPS modual mount is removed it is possible to install it backwards 
 
 
 ![image](https://github.com/user-attachments/assets/f8ac0325-36b7-4993-904b-d1edd53d29f9)
+![image](https://github.com/user-attachments/assets/f54a7570-f114-450c-85cf-ec51146e898b)
 
 		
 ### July 22 2024
