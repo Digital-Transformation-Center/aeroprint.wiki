@@ -1,5 +1,8 @@
 # Crashes/Repairs
-			
+	This page is for documenting any crashes and repairs as needed. 
+## DO NOT RISK BODILY HARM
+Crashes and parts breaking is a part of the development process. If the kill-switch on the controller and computer do not shut of the drone find a safe way to contain it until the motors stop. Please ensure if giving a demonstration that viewers are at a minimum 1 meter away. 
+		
 ### July 22 2024
 > * **Crash description:**		Multiple hard landings probably was the cause 
 > * **Problem:**   			Time of flight sensor came unplugged. Would not fly path 
