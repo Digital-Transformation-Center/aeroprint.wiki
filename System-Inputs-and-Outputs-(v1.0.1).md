@@ -96,8 +96,8 @@ In practice $z_{safety}$ should be considered the minimum ceiling height require
 When the `ready` button is pressed, the following file tree will be created:
 ```
 resources_file_path
-|-- select_dataset
-|   |-- `datasets`
+|-- `datasets`
+|   |-- select_dataset
 |   |   |-- scan_title
 |   |   |   |-- `images`
 |   |   |   |   |-- Generated image files (.jpg)
