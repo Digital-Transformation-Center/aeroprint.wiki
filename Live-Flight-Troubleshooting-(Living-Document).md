@@ -303,9 +303,8 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **New bugs?**					Yes - Unpredictable flight path - shot up in the air and when attempting to land it hit the ground twice hard. 2 legs are broken from previous test. 								Legs need repaired or replaced. Will go to  hardware store and get 2 part epoxy for nylon. Also need to email modal AI about replacements 
 > * **Additional notes**				N/A
 
-	--------------------------------------------------------------------------------------------------------------------------------------------------------		July 25 2024
-12.
-			---Bug issue---
+## July 25 2024
+### 12. Bug issue
 > * **Issue being dealt with**				Flight repeatability
 > * **Flight inputs**					null radius=0.6 height=0.4 min_height=0.1 printer=no
 > * **Description of intended path**			Original circular path - 2 circles / rate changed
@@ -319,8 +318,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 			--------Practice for demo / No changes, just running same code over and over-------- 
-13.
-			---Bug issue---
+### 13. Bug issue
 > * **Issue being dealt with**				Fly around a person safely
 > * **Flight inputs**					null radius=1.1 height=1.6 min_height=0.1 printer=no
 > * **Description of intended path**			Flies original 3 circle path around a person safely
@@ -357,8 +355,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 	
 	
 	--------------------------------------------------------------------------------------------------------------------------------------------------------		August 06 2024
-14.
-			---Bug issue---
+### 14. Bug issue
 > * **Issue being dealt with**				flight repeatability after faulty repair
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles
@@ -369,8 +366,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **New bugs?**				No
 > * **Additional notes**				N/A
 
-15.
-			---Bug issue---
+### 15. Bug issue
 > * **Issue being dealt with**				flight repeatability test
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles
@@ -381,8 +377,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **New bugs?**					Yes - drone was shaking mid-air but not like usual. It was able to complete the flight path correctly
 > * **Additional notes**				N/A
 
-16.
-			---Upgrade---
+### 16. Upgrade
 > * **Upgrade desired**				Changed cycles_s from 20->10
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles (faster or slower)
@@ -395,8 +390,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-17.
-			---Upgrade/Bug issue---
+### 17. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			Wanted to change cycle_s variable to make drone fly faster
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal
@@ -409,8 +403,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				Flew intended path at desired speed. Next step is to introduce stops in the fligh path
 
 
-18.
-			---Repeatability---
+### 18. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes
@@ -418,8 +411,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-19.
-			---Upgrade---
+### 19. Upgrade
 > * **Upgrade desired**				First new attempt at making the drone pause mid-flight
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with 5 second pauses every 45 degrees
@@ -430,8 +422,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				This code has been ready to go for a while but we kept having bug issues that made it not repeat
 
 
-20.
-			---Repeatability---
+### 20. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with pauses
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - Armed but did not take off
@@ -440,8 +431,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-21.
-			---Repeatability---
+### 21. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with pauses
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - Armed but did not attempt flight. Same as last test flight
@@ -450,8 +440,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-22.
-			---Repeatability---
+### 22. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with pauses
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - Armed but did not attempt flight. Same as last test flight
@@ -460,8 +449,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-23.
-			---Repeatability---
+### 23. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal --expected to run fine
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes - repeated last good fast run
@@ -470,8 +458,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-24.
-			---Repeatability---
+### 24. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with pauses --expected to run fine
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - Armed but did not attempt flight. 
@@ -484,8 +471,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 --------------------------------------------------------------------------------------------------------------------------------------------------------		August 07 2024
 			
 					
-25.
-			---Repeatability---
+### 25. Repeatability
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes - ran as expected from previous build
@@ -493,8 +479,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 				
 
-26.
-			---Upgrade---
+### 26. Upgrade
 > * **Upgrade desired**				Flight path with pauses - did not just copy large sections of code
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Original circular path - 2 circles. faster than normal with pauses
@@ -504,8 +489,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **New bugs?**					Yes - when it takes off it is the center of the circle
 > * **Additional notes**				Upon takeoff the drone moves to whatever the radius is set as and flys a circle around its takeoff point - not what we want
 
-27.
-			---Repeatability---
+### 27. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes
@@ -513,8 +497,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-28.
-			---Repeatability---
+### 28. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=0.7 height=1.0 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - had dual possible dual signal issue
@@ -522,8 +505,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-29.
-			---Repeatability---
+### 29. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=0.7 height=1.0 min_height=0.0 printer=no
 > * **Repeat the last run?**				No - did not arm
@@ -532,8 +514,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------		August 08 2024
 
-30.
-			---Repeatability---
+### 30. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes 
@@ -541,8 +522,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				Many repeated test runs were done today but not documented fully just wanted to make sure new flight path is repeatable and safe to scan a person
 
 
-31.
-			---Repeatability---
+### 31. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=0.5 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes 
@@ -550,8 +530,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				Experimented with pushing the drone - Can handle pushes mid-flight but I the prop is touched it will crash
 
 
-32.
-			---Repeatability---
+### 32. Repeatability
 > * **Description of intended path			Flight path with pauses
 > * **Flight inputs					null radius=1.2 height=1.0 min_height=0.0 printer=no
 > * **Repeat the last run?				Yes 
@@ -559,8 +538,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes				Experimented with wind - Used 2-20" box fans on high facing the drone. The drone wobbled mid-flight but stayed on path.
 
 
-33.
-			---Upgrade---
+### 33. Upgrade
 > * **Upgrade desired**				Changed number of circles from 2 -> 4
 > * **Flight inputs**					null radius=1.2 height=1.0 min_height=0.0 printer=no
 > * **Description of intended path**			Flies 4 circles instead of 2 for scanning a person
@@ -570,8 +548,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **New bugs?**					No - Just the same bug that was introduced with the paused flight update
 > * **Additional notes**				4 circles takes up a lot of battery - for testing keep circles at 2 for battery life
 
-34.
-			---Repeatability---
+### 34. Repeatability
 > * **Description of intended path**			Flight path with pauses
 > * **Flight inputs**					null radius=1.6 height=1.0 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes 
@@ -579,8 +556,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				This seems repeatable enough to fly around someone except the bug where radius=0 then it fly's out to user set radius at takeoff and landing
 
 
-35.
-			---Upgrade---
+### 35. Upgrade
 > * **Upgrade desired**				Changed number of circles from 4 -> 2
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			Flies 2 circles instead of 4 to save battery life
@@ -592,8 +568,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 
 
-36.
-			---Repeatability---
+### 36. Repeatability
 > * **Description of intended path**			2 circle flight path with pauses
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes - it flew 2 circles
@@ -601,8 +576,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-37.
-			---Repeatability---
+### 37. Repeatability
 > * **Description of intended path**			2 circle flight path with pauses
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes - it flew 2 circles
@@ -610,8 +584,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				There may be some issue with how the code is getting updated to the drone. most updates the drone has some error and then it gets fixed during 							repeatability tests. This may be from not doing a colcon build or a full drone restart. 
 
 
-38.
-			---Bug issue---
+### 38. Bug issue
 > * **Issue being dealt with**				modified code to remove extra variables and altitude adjustments
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			2 circle flight path with pauses
@@ -625,8 +598,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------		August 14 2024
 
-39.
-			---Bug issue---
+### 39. Bug issue
 > * **Issue being dealt with**				modified code to remove extra variables and altitude adjustments
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			2 circle flight path with pauses
@@ -638,8 +610,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				First test flight after being off almost a week
 
 
-40.
-			---Repeatability---
+### 40. Repeatability
 > * **Description of intended path**			2 circle flight path with pauses
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Repeat the last run?**				Yes
@@ -647,8 +618,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				Cleaning up code 
 
 
-41.
-			---Bug issue---
+### 41. Bug issue
 > * **Issue being dealt with**				Drone flies to close to the ground on the last circle
 > * **Flight inputs**					null radius=0.4 height=0.3 min_height=0.0 printer=no
 > * **Description of intended path**			2 circle flight path with pauses
@@ -658,13 +628,13 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Did the problem repeat?**			Yes
 > * **New bugs?**					Yes - Flies to close to the ground on last circle. when taking off it wanders but goes to correct flight path mostly
 > * **Additional notes**				There were multiple test flights done on this issue. I thought it was user error at first so I did not document. I will make sure with future updates to 								save the good builds before making > * **Additional changes**
---------------------------------------------------------------------------------------------------------------------------------------------------------		August 15 2024
+--------------------------------------------------------------------------------------------------------------------------------------------------------		### August 15 2024
 
 				Only dealt with minor bugs and issues. new code does not allow drone to arm. trying to figure this out. will need to make sure correct services are on and off
 				code does not seem to be being pushed to the drone correctly. I made a mistake inside px4 and added my email. - I was out of town for about a week and messed up
 				
 				
--------------------------------------------------------------------------------------------------------------------------------------------------		August 16 2024				
+### August 16 2024				
 
 				Continuation of no arm bug. Seems to be intermittent. I switched branches to deployed-v1.0.0 as a known good branch. ran through the whole start up process including 					colcon build in both px4 and in the directory. Then switched back to my main branch. Then did a code update to change flight speed and drone received it. This problem 					seems to come and go somehow. Earlier when I was learning how to run the drone by myself I would do a colcon build but it seemed to be redundant. I am not sure what 					changed. This could be the same issue we had during the demo on 07/26/2024
 				
@@ -675,8 +645,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 				Once back to the flight path with pauses it flies fine. Unsure of what the issue was. 
 
 
-42.
-			---Repeatability---
+### 42. Repeatability
 > * **Description of intended path**			3 circle flight path with pauses
 > * **Flight inputs**					null radius=0.4 height=0.5 min_height=0.2 printer=no
 > * **Repeat the last run?**				Yes
@@ -689,8 +658,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 						First day of Fall 2024 semester. I will be working usually only on Wednsday and Friday ~10 hours per week
 
 
-43.
-			---Upgrade/Bug issue---
+### 43. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			drone to start flight at edge of circle instead of center
 > * **Flight inputs**					null radius=0.4 height=0.5 min_height=0.2 printer=no
 > * **Description of intended path**			original flight path with pauses. flight to start at edge of the circle
@@ -703,8 +671,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-44.
--------------------------------------------------------------------------------------------------------------------------------------------------		August 21 2024	
+### 44. August 21 2024	
 						--- Start working on flight path spinning issues ---
 						
 				---Bug issue---
@@ -721,8 +688,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 -------------------------------------------------------------------------------------------------------------------------------------------------		August 28 2024	
 						Was out of town for the weekend
 
-45.
-			---Upgrade/Bug issue---
+### 45. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			drone spins and starts at center and needs corrected
 > * **Flight inputs**					null radius=0.4 height=0.5 min_height=0.2 printer=no
 > * **Description of intended path**			original 2 circle path with pauses
@@ -735,8 +701,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				
 
 
-46.
-			---Upgrade/Bug issue---
+### 46. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			drone spins and starts at center and needs corrected
 > * **Flight inputs**					null radius=0.4 height=0.5 min_height=0.2 printer=no
 > * **Description of intended path**			original 2 circle path with pauses
@@ -749,8 +714,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-47.
-			---Upgrade/Bug issue---
+### 47. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			drone spins and starts at center and needs corrected
 > * **Flight inputs**					null radius=0.4 height=0.5 min_height=0.2 printer=no
 > * **Description of intended path**			original 2 circle path with pauses
@@ -763,15 +727,15 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
--------------------------------------------------------------------------------------------------------------------------------------------------		September 04 2024	
+## September 04 2024	
 
 
 
 				Drone bricked up Fiday August 30 2024 I did not come in due to it not running and the lengthy process to unbrick, upload new software, and calibrate all sensors. Today 					September 4 2024 The drone is still bricked but I am reading all code to see startup procedure and where this problem has come from. There is a learning curve to ros 					and px4 currently. A few lines have been changed and documented in vscode. I will document all changes once I am able to fly again.
 				
-				Had a long conversation with Chatgpt. I will switch to SITL Gazebo simulation to try out new code before a real test flight. I also worked on modifying the flight path 					so that it is more dynamic and adjusts its radius.
+				 I will switch to SITL Gazebo simulation to try out new code before a real test flight. I also worked on modifying the flight path 					so that it is more dynamic and adjusts its radius.
 				
---------------------------------------------------------------------------------------------------------------------------------------------------	September 00 2024		
+--------------------------------------------------------------------------------------------------------------------------------------------------	## September 00 2024		
 				 
 
 48.
