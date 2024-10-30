@@ -5,6 +5,7 @@ ie: transfer from text document, format, remove unwanted material, make sure it 
 # Documentation of flight path errors
 
 Created July 23 2024
+### This documents intention is to be an easily read supplement to the VOXL documentation recorded each flight.
 
 All modifications in this document are based off of circular flight path from May 03 2024. Original out of the box flight path is a figure 8 pattern which has been modified. To see mathematical outputs that control the flight path in the current release follow this link in the wiki to Systems Inputs and Outputs.
 
