@@ -13,3 +13,9 @@ sudo make install
 sudo modprobe -r 8852be 
 sudo modprobe 8852be
 ```
+
+aeroprint-net-2.4G router
+
+The router provides a serial link connection. Meaning that it will connect to an already active network basiclly as a range extender but with its own network name. To have the router connect to a new network go to it's ip address 192.168.8.1 and under the Internet tab select the new network to connect to.
+Network name: aeroprint-net-2.4G
+Password: DTCg0Flyer5! 
