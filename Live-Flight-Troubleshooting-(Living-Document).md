@@ -237,7 +237,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Issue being dealt with:**				Need to press ready button multiple times
 > * **Flight inputs:**					null radius=0.6 height=0.4 min_height=0.1 printer=no
 > * **Description of intended path:**			Original circular path - 2 circles
-> * **Description of error:**				Pressed ready button multiple times but would not arm unless it was pressed multiple times / **kill switch did not work:**
+> * **Description of error:**				Pressed ready button multiple times but would not arm unless it was pressed multiple times / kill switch did not work
 > * **Modifications made or cause of error:**		Unknown
 > * **Remedy to fix issue:**				Full restart
 > * **Did the problem repeat?:**			Yes - pressed arm twice and had combo path problem. Kill switch worked	Note: I belive issue was caused by the combo path issue 
@@ -317,8 +317,7 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-
-			--------Practice for demo / No changes, just running same code over and over-------- 
+### Practice for demo / No changes, just running same code over and over
 ### 13. Bug issue
 > * **Issue being dealt with**				Fly around a person safely
 > * **Flight inputs**					null radius=1.1 height=1.6 min_height=0.1 printer=no
@@ -331,14 +330,12 @@ If this is due to multiple nodes with the same name then all logs for that logge
 > * **Additional notes**				N/A
 
 
-	--------------------------------------------------------------------------------------------------------------------------------------------------------		July 26 2024
-				-------Demo day------
-
-	Could not get to fly during demo. The rest of the demonstration went fine. We were able to show off new features and orginaztion 
-
-	Crashed drone on test flight right before demo. The top section of plastic arch snapped in half after losing control.
+## July 26 2024 
+### Demo day
+> * **Could not get to fly during demo. The rest of the demonstration went fine. We were able to show off new features and organization** 
+> * **Crashed drone on test flight right before demo. The top section of plastic arch snapped in half after losing control.**
 	
-	-----Demo no flight issue----- 
+	### Demo no flight issue 
 	Problem for flight during demo could be a network issue. The area we demonstrating had never been tested before. (Drone battery died the night before demo so we did not test)
 		During demo failure we quickly moved the drone to another room without unplugging the router and was able to arm and take-off. Tried to demo a second time before the rest of the team finished presenting but was unable to fly in demo space. 
 		
