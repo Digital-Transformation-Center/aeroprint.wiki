@@ -76,4 +76,7 @@ https://github.com/Digital-Transformation-Center/aeroprint/wiki/Starling-(Drone)
 > * **Suggested fix:**			replace motor and propellers
 > * **Actual fix:**			-
 > * **Did it work:**			-
-> * **Notes:**			
+> * **Notes:**	
+
+### September 2024
+### Temporarily switching to simulated flight to allow bug issues and crashes to happen without costly crashes 		
