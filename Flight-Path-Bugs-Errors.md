@@ -1,4 +1,4 @@
-This page of the WIKI is to document the troubleshooting process. Either additional similar pages will be created or the page will expand to cover all bug error issues. 
+This page of the WIKI is to document the troubleshooting process. Either additional similar pages will be created from other team members using thier own format or the page will expand to cover all bug error issues. 
 
 I am still thinking of the format and procedure for maintaining this document. Below is an example issue:
 
