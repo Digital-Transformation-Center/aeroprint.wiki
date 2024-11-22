@@ -586,8 +586,8 @@ For the future I will try and only update one thing at a time even it makes the 
 						unsure of problem.  possible guesses: Router not working right, user error, broken code. 
 
 
-###August 19 2024	
-###First day of Fall 2024 semester.
+### August 19 2024	
+### First day of Fall 2024 semester.
 
 
 ### 43. Upgrade/Bug issue
@@ -617,7 +617,7 @@ For the future I will try and only update one thing at a time even it makes the 
 > * **New bugs?**					Yes - uncontrolled flight. stripped threads from motor. replacement ordered
 > * **Additional notes**				Drone crashed into rafters. killswitch and land button did not work. bend multiple propellers and stripped threads from motor. new one ordered
 					
-###August 28 2024	
+### August 28 2024	
 
 ### 45. Upgrade/Bug issue
 > * **Upgrade/Issue being dealt with**			drone spins and starts at center and needs corrected
@@ -667,7 +667,7 @@ For the future I will try and only update one thing at a time even it makes the 
 				
 > * **I will switch to SITL Gazebo simulation to try out new code before a real test flight. I also worked on modifying the flight path 					so that it is more dynamic and adjusts its radius.**
 				
---------------------------------------------------------------------------------------------------------------------------------------------------	## September 00 2024		
+### September 00 2024		
 				 
 
 48.
@@ -676,105 +676,7 @@ For the future I will try and only update one thing at a time even it makes the 
 
 50.
 
-51.
 
-52.
-
-53.
-
-54.
-
-55.
-
-56.
-
-57.
-
-58.
-
-59.
-
-60.
-
-61.
-
-62.
-
-63.
-
-64.
-
-65.
-
-66.
-
-67.
-
-68.
-
-69.
-
-70.
-
-71.
-
-72.
-
-73.
-
-74.
-
-75.
-
-76.
-
-77.
-
-78.
-
-79.
-
-80.
-
-81.
-
-82.
-
-83.
-
-84.
-
-85.
-
-86.
-
-87.
-
-88.
-
-89.
-
-90.
-
-91.
-
-92.
-
-93.
-
-94.
-
-95.
-
-96.
-
-97.
-
-98.
-
-99.
-
-100.
 
 
 
