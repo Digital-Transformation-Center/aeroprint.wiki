@@ -1,7 +1,3 @@
-Properly formatted live flight documentation -Still need to finish 
-
-ie: transfer from text document, format, remove unwanted material, make sure it is easy to read and edit for others 
-
 # Documentation of flight path errors
 
 Created July 23 2024
