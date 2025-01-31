@@ -663,7 +663,9 @@ For the future I will try and only update one thing at a time even it makes the 
 				
 > * **I will switch to SITL Gazebo simulation to try out new code before a real test flight. I also worked on modifying the flight path 					so that it is more dynamic and adjusts its radius.**
 				
-### September 00 2024		
+### January 31 2025		
+Project has been wrapped up as of January 31st 2025. Was not able to test new code in live flight. For continued testing please refer to issues [142](https://github.com/Digital-Transformation-Center/aeroprint/issues/142), [143](https://github.com/Digital-Transformation-Center/aeroprint/issues/143), and [144](https://github.com/Digital-Transformation-Center/aeroprint/issues/144). These were all tested in simulation and preformed well. 
+
 				 
 
 48.
