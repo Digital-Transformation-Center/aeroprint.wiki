@@ -9,7 +9,7 @@ https://github.com/Digital-Transformation-Center/aeroprint/wiki/System-Inputs-an
 
 ### All modifications in this document are based off of circular flight path from May 03 2024 
 
-Approx. setup time (From pulling supplies out of box -> Test flight) - 4+ minutes
+Approx. setup time (From pulling supplies out of box -> Test flight) - 5+ minutes
 
 Approx. repeat test flight (re-enter commands to terminal -> Test flight) - 3+ minutes
 
@@ -559,18 +559,18 @@ If this is due to multiple nodes with the same name then all logs for that logge
 
 ### August 15 2024
 
-> * **Only dealt with minor bugs and issues. new code does not allow drone to arm. trying to figure this out. will need to make sure correct services are on and off**
-> * **Code does not seem to be being pushed to the drone correctly. I made a mistake inside px4 and added my email. - I was out of town for about a week and messed up.**
+> * Only dealt with minor bugs and issues. new code does not allow drone to arm. trying to figure this out. will need to make sure correct services are on and off**
+> * Code does not seem to be being pushed to the drone correctly. I made a mistake inside px4 and added my email. - I was out of town for about a week and messed up.**
 				
 				
 ### August 16 2024				
 
-> * **Continuation of no arm bug. Seems to be intermittent. I switched branches to deployed-v1.0.0 as a known good branch. ran through the whole start up process including colcon build in both px4 and in the directory. Then switched back to my main branch. Then did a code update to change flight speed and drone received it. This problem seems to come and go somehow. Earlier when I was learning how to run the drone by myself I would do a colcon build but it seemed to be redundant. I am not sure what changed. This could be the same issue we had during the demo on 07/26/2024**
+> * Continuation of no arm bug. Seems to be intermittent. I switched branches to deployed-v1.0.0 as a known good branch. ran through the whole start up process including colcon build in both px4 and in the directory. Then switched back to my main branch. Then did a code update to change flight speed and drone received it. This problem seems to come and go somehow. Earlier when I was learning how to run the drone by myself I would do a colcon build but it seemed to be redundant. I am not sure what changed. This could be the same issue we had during the demo on 07/26/2024
 				
-Reverted the code back to the original since I was unsure where the problem was. I will now re-introduce my updates to the flight path with pauses. 
-For the future I will try and only update one thing at a time even it makes the initial process slower. Introducing new bugs and errors takes much time and frustration. Also Known good code will be saved more often so I do not have to revert back to the original circle path every time an issue like this occurs.**
+> * Reverted the code back to the original since I was unsure where the problem was. I will now re-introduce my updates to the flight path with pauses. 
+For the future I will try and only update one thing at a time even it makes the initial process slower. Introducing new bugs and errors takes much time and frustration. Also Known good code will be saved more often so I do not have to revert back to the original circle path every time an issue like this occurs.
 				
-> * **Once back to the flight path with pauses it flies fine. Unsure of what the issue was.** 
+> * Once back to the flight path with pauses it flies fine. Unsure of what the issue was.
 
 
 ### 42. Repeatability
