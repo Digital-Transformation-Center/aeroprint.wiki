@@ -79,4 +79,7 @@ https://github.com/Digital-Transformation-Center/aeroprint/wiki/Starling-(Drone)
 > * **Notes:**	
 
 ### September 2024
-### Temporarily switching to simulated flight to allow bug issues and crashes to happen without costly crashes 		
+### Temporarily switching to simulated flight to allow bug issues and crashes to happen without costly crashes 	
+
+### January 31 2025
+USB cable for simulation needs repaired. Wires got pulled from terminal and previously a wire broke and was not able to be soldered yet.	
