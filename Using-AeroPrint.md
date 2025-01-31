@@ -66,7 +66,7 @@ Note: there are limits for the size of the flight path. If you would like to sen
 
 [Current AeroPrint release ](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Live-Flight-(Current-AeroPrint-Release)) detailed instructions.
 
-[Current issues](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Flight-Path-Bugs-Errors) 
+[Current issues](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Flight-Path-Bugs-Errors) with development
 
 [Debugging scripts](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Debugging) with errors
 
