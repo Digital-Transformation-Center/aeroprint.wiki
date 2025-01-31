@@ -1,6 +1,7 @@
 # Aeroprint Project Resources
 
-## Using Aeroprint for demonstration. 
+
+## Using Aeroprint for demonstration. (New Users of AeroPrint Start Here)
 ### Follow this link for a quick guide to use the Aeroprint project. 
 [Link for using AeroPrint](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Using-AeroPrint)
 
