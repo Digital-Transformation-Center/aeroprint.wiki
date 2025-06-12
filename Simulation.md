@@ -45,6 +45,9 @@ This connection allows us to access VOXL2 over a wired connection using Android 
 #### **(b)** Connect the USB-to-TTL JST connector to the ESC connector on the VOXL2. 
 This connection allows the flight controller to send px4 flight instructions to the Gazebo flight simulator software.
 In the case of our wiring, the connection from the USB TTL cable to the JST connector should be as follows:
+>[!NOTE]
+>As of June 12 2025, USB-to-TTL cable in the AeroPrint kit has been unified into one cable. If you have the unified cable, you may omit the following connection guide, and simply connect the cable to your computer's USB port and the VOXL2.
+
 |USB Cable|JST Cable|
 |---|---|
 |GREEN|ORANGE|
