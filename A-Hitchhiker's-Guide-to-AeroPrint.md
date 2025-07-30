@@ -286,9 +286,16 @@ systemctl disable aeroprint-chatter # Disable AeroPrint from running on boot (no
 systemctl enable aeroprint-chatter # ENable AeroPrint to run on boot (note this will not start the container.)
 ```
 
+## Passwords
+Network, Starling, and 3D Printer login information can be found in [this sheet](https://docs.google.com/spreadsheets/d/1yFZEmc8ywkUk3hX5xoZtTVT8HxtQj8SddbJBOsPVF40/edit?usp=sharing). You must be granted explicit access to view this information. 
+
 ## Connecting to Starling
 Information for connecting to the Starling's shell can be found [here](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Connecting-to-the-Starling)
 
+### Development Networking
+A GL-iNet Beryl router is used in development to connect the Starling, a host computer, and the Prusa printer to the same network, while bridging internet from a host network (like the DTC WiFi). This router broadcasts an `aeroprint-net-5G` 5GHz and an `aeroprint-net-2.4G` 2.4GHz network. 
+
+When logged into the router, you can configure things like the bridged network, clients and static IP addresses, etc. 
 ## Flying Starling
 ### Manual Flight
 ModalAI has published a video to educate users on flying the Starling, which can be found [here](https://www.youtube.com/watch?v=Cpbbye3Z6co)
