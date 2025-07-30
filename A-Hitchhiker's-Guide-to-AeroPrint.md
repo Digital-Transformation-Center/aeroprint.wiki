@@ -217,3 +217,123 @@ This results in one mass of points, which can be converted into a mesh. This pro
 
 ## Git
 I recommend starting with [this guide](https://docs.github.com/en/get-started/git-basics), and googling. Git will be essential for working on this project.
+
+## Deploying
+Deploying AeroPrint in the 1.2 release is designed to be fast and easy, but it's still important to understand. 
+
+In all **updated** branches, you should find a `deploy` folder which contains two packages (`starling` and `host`). Because all compute features of Aeroprint 1.2 are run locally on Starling, only the `starling` package in the `deploy` section is used. 
+
+Deploying on the Starling can be as easy as one command line, buts it's important to know how we got there. First, in the `exec` folder, youll find the files:
+```
+Dockerfile
+entrypoint.sh
+px4_msgs_install.tar.gz
+requirements.txt
+```
+
+`Dockerfile` is the most critical file, as it contains all the information to configure the container in which AeroPrint runs ([learn more](https://docs.docker.com/reference/dockerfile/)). Entrypoint is the script that is run when the container starts, which is configured at the end of the `Dockerfile`. The contents of this file will look something like this: 
+``` bash
+source /opt/ros/humble/setup.bash
+source /home/aeroprint_user/external_packages/install/setup.bash
+
+colcon build
+source install/setup.bash
+
+ros2 launch starling aeroprint.launch.py
+
+echo "Starting the host entrypoint script..."
+```
+Here, we make sure to source the ROS 2 Humble install and the PX4 messages install (in external_packages). Then, we build the AeroPrint ROS packages. It's important to note that the source files for AeroPrint are not copied into the container, but mounted, So if files in `aeroprint` change on the drone and it is rebooted, the container will change. Finally, using ROS2 launch ([learn more](https://docs.ros.org/en/foxy/Tutorials/Intermediate/Launch/Launch-Main.html)), the code is executed. 
+
+To run the container, we use Docker Compose ([learn more](https://docs.docker.com/compose/)), which is configured in the `aeroprint/deploy/starling/docker-compose-yaml` file. This file configured *how* the container will execute, including networking, mounted directories, etc. 
+
+One important note about this file is that for AeroPrint to fly the Starling, the following settings must be present:
+``` yaml
+  network_mode: host
+  ipc: host
+```
+
+The 'requirements.txt' file is also important, as it tells docker which Python packages are needed. If you need to install any packages with `pip` when you run your code, those packages should be added to the `requirements.txt` file. 
+
+### Manual Execution
+To run the container manually, in the `aeroprint/deploy/starling` directory, run the command 
+``` bash
+docker compose up
+```
+
+If you have made changes to packages (dependencies especially), you may want to rebuild the container using either:
+``` bash
+docker compose build # or
+docker compose up --build # to run the container with a fresh build.
+```
+
+### Installation
+To automatically run AeroPrint on startup, it is installed as a systemd ([learn more](https://systemd.io/)) service. In the latest versions, the service is called `aeroprint-chatter` and can be installed with the `aeroprint/deploy/starling/install.sh` file:
+``` bash
+bash install.sh
+```
+
+This script installs services for the necessary ROS and networking components alongside AeroPrint. 
+
+This script only needs to be run once (so you will probably never need to run it).
+
+However, the AeroPrint service can be managed in the following ways:
+``` bash
+systemctl stop aeroprint-chatter # Stop the container
+systemctl restart aeroprint-chatter # Restart the container
+systemctl start aeroprint-chatter # Start the container if it isn't running
+systemctl disable aeroprint-chatter # Disable AeroPrint from running on boot (note this will not stop the container)
+systemctl enable aeroprint-chatter # ENable AeroPrint to run on boot (note this will not start the container.)
+```
+
+## Connecting to Starling
+Information for connecting to the Starling's shell can be found [here](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Connecting-to-the-Starling)
+
+## Flying Starling
+### Manual Flight
+ModalAI has published a video to educate users on flying the Starling, which can be found [here](https://www.youtube.com/watch?v=Cpbbye3Z6co)
+
+### Autonomous Flight
+Flying with AeroPrint should be done with caution, as unexpected events will happen. First, always fly with the controller connected even if you do not intend to use it during flight. 
+
+When the controller is connected, ensure the kill switch is not depressed, then attempt to arm the drone in manual mode to ensure proper functioning (you should know how to do this from [the video](https://www.youtube.com/watch?v=Cpbbye3Z6co)). If the drone does not arm, you may need to switch to Position Hold mode, then back to Manual mode and try again. See the FAQs section for more info. You may disarm the drone when you have ensured proper operation. This shoulod be done prior to every flight. 
+
+Before flying autonomously, switch the controller to Position Hold mode (middle position on the mode switch). Then, center the left control stick. This setup will ensure that when there is an unexpected event, you can gain control over the Starling by simply switching control into manual mode (away position on the mode switch), and it will lower safely to the ground. 
+
+During autonomous flight, the kill switch is a last resort, and will immediately disengage the motors, causing the drone to fall to the ground. Instead, switch the drone into manual mode to take control.
+
+## FAQs
+<details>
+<summary>Why can't I arm the Starling?</summary>
+
+This could be to several factors. 
+
+1. First, make sure the ESC is connected to the control board (more information [here](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Simulation#b-connect-the-usb-to-ttl-jst-connector-to-the-esc-connector-on-the-voxl2))
+2. Next run `voxl-inspect-services` in the Starling shell. You should see a 'voxl-px4' and a `voxl-qvio-server` service that are running. If either are not running, enable and start them with systemd (learn how they were disabled [here](https://github.com/Digital-Transformation-Center/aeroprint/wiki/Simulation#manage-services))
+3. If the necessary services are running and the ESC is connected, switch modes on the Starling controller, then try to arm. 
+4. If all else fails, the controller may not be connecting, in which case you should follow [this guide](https://www.youtube.com/watch?v=7OwGS-kcFVg)
+</details>
+
+<details>
+<summary>What ROS topics are used in AeroPrint?</summary>
+
+Refer to the V1.2 page of [this sheet](https://docs.google.com/spreadsheets/d/1Y6oiImIveAuDBZtEma31qTKM4opTlhWl7sIRLDlsNt4/edit?usp=sharing) to see a list of ROS topics used. Note that this may be an incomplete list. 
+</details>
+
+<details>
+<summary>How do I replace damaged propellers?</summary>
+
+It's not uncommon in the event of a collision for the propellers on the Starling to be damaged. If any dents or other signs of damage are noticed, it is critical to replace the damaged propeller. 
+
+With the AeroPrint supplies, there is a white box labeled 'AeroPrint Spare Propellers'. This box has propellers, small screwdrivers, and screws. 
+
+First, note the direction of the propeller. There are two different propeller directions, and it is important that the replacement propellers face the right direction. Carefully unscrew the damaged propeller and discard of the propeller and the screw with which it was mounted. Then, grab a new screw (with blue loctite on the threads) and carefully screw on a new propeller until tight. 
+
+Be very careful not to overtighten the screw, or the threads in the motor can be stripped.
+
+If propellers are not threading properly into a motor, the motor itself may be damaged. To replace a motor, you can find a replacement [here](https://www.modalai.com/products/starling-2-replacement-parts?variant=49707605393712). You will need to solder the new motor to the speed controller in the same way the previous motor was installed. This will require disassembly of the drone. 
+
+New propellers can be purchased oficially [here](https://www.modalai.com/products/starling-2-replacement-parts?variant=49707601822000), or for cheaper [here](https://www.amazon.com/Propellers-Accessories-Compatible-Replacement-Quick-Release/dp/B0987NWJ5N/).
+</details>
+
+
